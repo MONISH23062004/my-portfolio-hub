@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual Environment
+backend-fastapi/.venv/
+.venv/
+env/
+venv/
+
+# Environment Variables
+.env
+*.env
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Cache & Metadata
+*.egg-info/
+.cache/
