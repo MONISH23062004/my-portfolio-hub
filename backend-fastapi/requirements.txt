@@ -4,3 +4,7 @@ httpx
 pydantic[email]
 python-dotenv
 asyncpg
+SQLAlchemy
+databases
+psycopg2-binary
+

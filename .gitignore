@@ -35,3 +35,9 @@ Thumbs.db
 # Cache & Metadata
 *.egg-info/
 .cache/
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+*.log
+
